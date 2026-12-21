@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">قارئ العداد</string>
+    <string name="nav_home">المشتركون</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_scan_meter">مسح العداد</string>
+    <string name="action_add_subscriber">إضافة مشترك</string>
+    <string name="action_add_reading">قراءة جديدة</string>
+    <string name="action_add_payment">تسجيل دفعة</string>
+    <string name="action_export_pdf">تصدير PDF</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_print">طباعة</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">تعديل</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="camera_permission_title">صلاحية الكاميرا مطلوبة</string>
+    <string name="camera_permission_desc">لتصوير العداد واستخراج الأرقام تلقائياً بدون إنترنت، يرجى السماح باستخدام الكاميرا.</string>
+    <string name="camera_grant_button">السماح بالكاميرا</string>
+    <string name="camera_manual_fallback">الإدخال اليدوي بدلاً من ذلك</string>
+    <string name="cd_meter_photo">صورة العداد الموثقة</string>
+    <string name="cd_empty_illustration">رسم توضيحي لمسح عداد الكهرباء</string>
+    <string name="cd_hero_pattern">خلفية ملخص الاستهلاك</string>
+    <string name="cd_scan_button">تصوير العداد واستخراج القراءة</string>
+    <string name="cd_toggle_flash">تشغيل أو إيقاف الكشاف</string>
+    <string name="cd_pick_photo">اختيار صورة من الجهاز</string>
+    <string name="cd_back">رجوع</string>
+</resources>
